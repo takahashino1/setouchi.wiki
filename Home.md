@@ -34,6 +34,8 @@ web
 
 ### リスト化
 かぼちゃの画像ファイルへのパスを評価付きでリストにします
+
+####input_rz.txt
 ```input_rz.txt
 /home/ken-kaiho/images/learning_resize/good/914377_247543562101984_1420095461_n.jpg 0
 /home/ken-kaiho/images/learning_resize/good/916476_950585771684823_1615779963_n.jpg 0
@@ -46,6 +48,7 @@ web
 mogrify -resize 32x32! naoshima_aka_kabocha.jpg
 
 このファイルをいじると自動変換も可能です
+######mcz_input.py
 ```mcz_input.py
 IMAGE_SIZE = 240
 INPUT_SIZE = 240
@@ -65,6 +68,7 @@ python mcz_main.py
 ```
 これにより、/tmp配下に学習結果のモデルが生成されます
 
+#### 生成されたモデルの例
 ```生成されたモデルの例
 $ ll /tmp/data.2016-11-24T14\:16\:34.256708/
 total 151940
@@ -84,6 +88,7 @@ python mcz_eval.py /tmp/data.2016-11-24T12\:55\:10.306060/model.ckpt-999 /tmp/im
 ```
 python プログラム名 TensorFlowモデル名 判定画像
 
+####実行結果の例
 ```実行結果の例
 [10.9, 89.1]
 ['bad', 'bad']
