@@ -45,6 +45,14 @@ web
 解像度が高いと処理が重くなるのでリサイズします。
 mogrify -resize 32x32! naoshima_aka_kabocha.jpg
 
+このファイルをいじると自動変換も可能です
+```mcz_input.py
+IMAGE_SIZE = 240
+INPUT_SIZE = 240
+DST_INPUT_SIZE = 32
+```
+こうすると、240pxの画像を32pxに変換して学習データにしてくれます
+
 なお、pythonプログラムの方も、合わせて解像度の設定をします。
 解像度が合わないと、pythonのプログラムの実行時にこんな感じのエラーが出ます・・
 ```
